@@ -1,0 +1,20 @@
+E-COMMERCE STORE LICENSE — MINISTRY OF COMMERCE
+Authority: Ministry of Commerce, Business Licensing Department
+Applies to: Any individual or company selling goods/services online.
+
+Requirements:
+1. Valid national ID or commercial registration (CR) number.
+2. Proof of business address or a registered virtual office.
+3. Bank account under the business name (for VAT-registered stores, a tax number).
+4. A completed "E-Commerce Activity Declaration" form.
+5. Platform details: domain name or marketplace account (e.g. Salla, Shopify).
+
+Process:
+Step 1: Submit CR application (3-5 business days).
+Step 2: Register on the national e-commerce platform registry.
+Step 3: Link a payment gateway and submit the Activity Declaration.
+Step 4: Receive the E-Commerce License (valid 1 year, renewable).
+
+Fees: Standard CR fee + e-commerce registry fee (varies by activity type).
+Common rejection reasons: mismatched business name across documents,
+missing bank letter, unregistered domain ownership.

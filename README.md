@@ -154,8 +154,9 @@ The project integrates **LangSmith** tracing. When `LANGCHAIN_TRACING_V2` is ena
 
 ## Program
 
-**Course:** Building Agentic AI Systems  
-**Provided by:** [SDAIA Academy](([https://github.com/SDAIAAcademy])) × Daico Academy
+**Course:** Building Agentic AI Systems
+
+**Provided by:** [SDAIA Academy](https://github.com/SDAIAAcademy) × Daico Academy
 
 ## Repository
 
